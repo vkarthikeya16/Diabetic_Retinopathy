@@ -1,0 +1,97 @@
+========================================================================
+          DIABETIC RETINOPATHY BINARY CLASSIFICATION REPORT
+========================================================================
+
+Generated: 06-Nov-2025 13:28:58
+
+1. DATASET SUMMARY
+-------------------
+Total samples: 300
+No_DR samples: 150 (50.0%)
+DR samples: 150 (50.0%)
+
+2. FEATURE ENGINEERING
+----------------------
+Total features extracted: 20
+
+Feature categories:
+  - Intensity features: Mean, Std, Skewness, Kurtosis
+  - Texture features: GLCM metrics (Contrast, Correlation, etc.)
+  - Shape features: Lesion area, eccentricity, perimeter
+  - Color features: RGB channel statistics
+  - Clinical features: Blood vessel density, optic disc intensity
+
+3. STATISTICAL ANALYSIS
+------------------------
+Significant features (p < 0.05): 15 out of 20
+
+Top 5 most discriminative features:
+  1. Entropy (p = 0.0000, t = -9.92)
+  2. Std_Intensity (p = 0.0000, t = -9.66)
+  3. Mean_Intensity (p = 0.0000, t = -9.49)
+  4. Optic_Disc_Intensity (p = 0.0000, t = -9.43)
+  5. Green_Channel_Mean (p = 0.0000, t = -9.34)
+
+4. MODEL PERFORMANCE COMPARISON
+--------------------------------
+
+Model: k-NN (k=5)
+  Accuracy:    83.33%
+  Precision:   82.61%
+  Recall:      84.44%
+  Specificity: 82.22%
+  F1-Score:    83.52%
+
+Model: Logistic Regression
+  Accuracy:    75.56%
+  Precision:   82.86%
+  Recall:      64.44%
+  Specificity: 86.67%
+  F1-Score:    72.50%
+
+Model: Naive Bayes
+  Accuracy:    75.56%
+  Precision:   84.85%
+  Recall:      62.22%
+  Specificity: 88.89%
+  F1-Score:    71.79%
+
+Model: Linear SVM
+  Accuracy:    73.33%
+  Precision:   81.82%
+  Recall:      60.00%
+  Specificity: 86.67%
+  F1-Score:    69.23%
+
+Model: Decision Tree
+  Accuracy:    65.56%
+  Precision:   68.42%
+  Recall:      57.78%
+  Specificity: 73.33%
+  F1-Score:    62.65%
+
+5. BEST PERFORMING MODEL
+-------------------------
+Best model: k-NN (k=5)
+Accuracy: 83.33%
+
+6. CONCLUSIONS
+---------------
+- Successfully developed binary DR classification system
+- Extracted 20 mathematical features from retinal images
+- Compared 5 machine learning algorithms
+- Best model achieved 83.33% accuracy on test set
+- Statistical analysis revealed significant class differences
+- All models implemented with custom code (non-neural approaches)
+
+7. REPRODUCIBILITY NOTES
+-------------------------
+- Random seed: 42 (for reproducible results)
+- Train/Test split: 70/30
+- Feature normalization: Z-score standardization
+- All code modules are fully documented with mathematical formulas
+- Results can be reproduced by running main_DR_pipeline.m
+
+========================================================================
+                           END OF REPORT
+========================================================================
